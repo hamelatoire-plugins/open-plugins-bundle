@@ -7,5 +7,6 @@
   { "repo": "open-stereo-expander", "name": "Open Stereo Expander", "description": "Mono-compatible stereo expander" },
   { "repo": "open-auto-pitch", "name": "Open Auto Pitch", "description": "Automatic pitch correction for voices" },
   { "repo": "open-key-detector", "name": "Open Key Detector", "description": "Key and scale detector" },
-  { "repo": "open-pitch-shifter", "name": "Open Pitch Shifter", "description": "Pitch shifter playable from MIDI" }
+  { "repo": "open-pitch-shifter", "name": "Open Pitch Shifter", "description": "Pitch shifter playable from MIDI" },
+  { "repo": "open-ir-loader", "name": "Open IR Loader", "description": "Impulse response loader for cabinets and short reverbs" }
 ]

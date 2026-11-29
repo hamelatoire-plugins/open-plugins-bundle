@@ -17,6 +17,7 @@ Hosts and Windows save identities, and two plugins that share one collide: a hos
 | open-auto-pitch | `com.hamelatoire.auto-pitch` | `HamelatoireAPtch` | `Atpt` | `791E802D-8F52-414F-A534-15459959C518` |
 | open-key-detector | `com.hamelatoire.key-detector` | `HamelatoireKeyDt` | `Keyd` | `5B0A7C0B-0DE7-43D2-A2E2-5F8B8603D5CC` |
 | open-pitch-shifter | `com.hamelatoire.pitch-shifter` | `HamelatoirePShft` | `Pshf` | `01EC98E8-2517-42EA-8AC2-1C640BB1EDE4` |
+| open-ir-loader | `com.hamelatoire.ir-loader` | `HamelatoireIRLdr` | `Irld` | `35B982B3-EA41-4DCD-B992-ADCA5BCB26C0` |
 | open-plugins-bundle (this installer) | | | | `D8C729D1-8721-4CC0-9869-6D0FD86DD088` |
 
 ## Consequences
