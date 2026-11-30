@@ -128,7 +128,7 @@ while IFS=$'\t' read -r repo name description; do
     # bundles (folders) named after bundler.toml (ADR 0009).
     for format in "${formats[@]}"; do
         extension=$(format_extension "$format")
-        printf -v "found_$format" ''
+        unset "found_$format"
         matches=()
         while IFS= read -r -d '' match; do matches+=("$match"); done \
             < <(find "$dir" -mindepth 1 -maxdepth 1 -type d -name "*.$extension" -print0)
@@ -145,7 +145,7 @@ while IFS=$'\t' read -r repo name description; do
     outline_plugins+=("      <line choice=\"$choice_plugin\"/>")
     for format in "${formats[@]}"; do
         found=found_$format
-        bundle=${!found}
+        bundle=${!found:-}
         [[ -n $bundle ]] || continue
         id=$(identifier "$repo" "$format")
         payload=$roots/$repo.$format
